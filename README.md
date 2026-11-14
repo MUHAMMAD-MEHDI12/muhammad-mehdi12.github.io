@@ -1,27 +1,42 @@
-# Muhammad Mehdi personal website
+# Muhammad Mehdi — personal academic website
 
-React + Vite site. All text lives in `src/data.js`; the GRACE chart data is `src/grace_series.json`.
+Live at **https://muhammad-mehdi12.github.io**. Built with React + Vite, deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml` on every push to `main`.
 
-## Run it on your computer
-1. Install Node.js (version 20 or newer) from https://nodejs.org
-2. In this folder run:
-   npm install
-   npm run dev
-3. Open the address it prints (usually http://localhost:5173).
+## Edit content
 
-## Publish on GitHub Pages (free)
-1. On GitHub, create a new public repository named exactly: muhammad-mehdi12.github.io
-2. Upload everything in this folder to that repository (including the hidden `.github` folder), or use:
-   git init
-   git add .
-   git commit -m "Personal website"
-   git branch -M main
-   git remote add origin https://github.com/muhammad-mehdi12/muhammad-mehdi12.github.io.git
-   git push -u origin main
-3. In the repository go to Settings > Pages > Build and deployment > Source, and choose "GitHub Actions".
-4. Wait 1-2 minutes. The site will be live at https://muhammad-mehdi12.github.io
+Everything you see on the site comes from **`src/data.js`**. Open it, change the text, push, and the site rebuilds automatically (1–2 minutes).
 
-Your existing project pages (carbonscope-tx, demography-atlas) keep working, because they live in their own repositories.
+| What | Where in `src/data.js` |
+|---|---|
+| Name, title, affiliation, one-paragraph bio, "seeking" line | `profile` |
+| Email, Google Scholar, ORCID, LinkedIn, GitHub, Hugging Face, CV links | `links` (set `url: ''` to hide one) |
+| Research interests | `researchInterests` |
+| Current project / thesis | `thesis` |
+| News items (newest first) | `news` |
+| Publications and manuscripts (BibTeX is generated automatically) | `publications` — fill `doi`, `pdf` or `url` as items get published |
+| Projects | `projects` |
+| Teaching and mentoring | `teaching` (delete all items to hide the section) |
+| Experience and education | `timeline` |
+| Skills, certificates, events | `skills`, `certificates`, `events` |
+| Contact blurb and postal address | `contact` |
 
-## Update content
-Edit `src/data.js` (text, projects, manuscripts) and replace `public/Muhammad_Mehdi_CV.pdf` or `public/photo.png`. Push to GitHub and the site rebuilds automatically.
+Files: replace `public/Muhammad_Mehdi_CV.pdf` and `public/photo.png` (a 400×400 px or larger square photo looks sharper on retina screens). `public/bg-karakoram.jpg` is the banner; `public/og-image.jpg` is the preview card shown when the link is shared on LinkedIn/WhatsApp/X.
+
+## Placeholders
+
+Anything in `src/data.js` that starts with `[PLACEHOLDER` is shown on the site with an amber **Placeholder** badge so it cannot be missed. Replace the text (or delete the item) and the badge disappears. Search the file for `PLACEHOLDER` to find them all.
+
+## Run locally
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # production build in dist/
+```
+
+## Stack and conventions
+
+- React 18 + Vite 6, no UI framework. Fonts (Source Serif 4, Inter) are self-hosted via `@fontsource-variable`, so there are no third-party requests.
+- Single page with anchor navigation, scroll-spy, dark mode, print stylesheet.
+- SEO: canonical URL, Open Graph/Twitter cards, JSON-LD `Person`, `robots.txt`, `sitemap.xml`, `404.html`.
+- Existing project pages (carbonscope-tx, demography-atlas) live in their own repositories and keep working.
