@@ -89,7 +89,7 @@ ul.plain, ol.plain, .plain { list-style: none; margin: 0; padding: 0; }
   -webkit-backdrop-filter: saturate(140%) blur(8px);
   border-bottom: 1px solid var(--rule);
 }
-.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; }
+.header-inner { display: flex; align-items: center; justify-content: flex-end; gap: 16px; min-height: 60px; }
 .brand { font: 600 19px/1 var(--serif); color: var(--ink); text-decoration: none; letter-spacing: 0; white-space: nowrap; }
 .brand:hover { color: var(--accent); }
 .site-nav { display: flex; align-items: center; gap: 4px; }

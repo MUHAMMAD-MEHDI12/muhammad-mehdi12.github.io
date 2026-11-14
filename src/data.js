@@ -39,8 +39,7 @@ export const profile = {
 // Set `url` to '' to hide a link. Placeholders are flagged on the page.
 export const links = [
   { id: 'email', label: 'Email', url: 'mailto:geomehdi12@gmail.com', text: 'geomehdi12@gmail.com' },
-  { id: 'scholar', label: 'Google Scholar', url: '[PLACEHOLDER: paste your Google Scholar profile URL, e.g. https://scholar.google.com/citations?user=XXXX]' },
-  { id: 'orcid', label: 'ORCID', url: '[PLACEHOLDER: paste your ORCID URL, e.g. https://orcid.org/0000-0000-0000-0000]' },
+  { id: 'orcid', label: 'ORCID', url: 'https://orcid.org/0009-0003-2934-2178' },
   { id: 'linkedin', label: 'LinkedIn', url: 'https://linkedin.com/in/muhammad-mehdi-2726872a7' },
   { id: 'github', label: 'GitHub', url: 'https://github.com/MUHAMMAD-MEHDI12' },
   { id: 'huggingface', label: 'Hugging Face', url: 'https://huggingface.co/GEOMEHDI12' },
@@ -86,7 +85,6 @@ export const news = [
   { date: 'Apr 2026', text: 'Joined the GeoScape Analytics Lab, University of the Punjab, as an undergraduate research intern.' },
   { date: 'Apr 2026', text: 'Attended “Open-Source GeoAI for Earth Observation”, a webinar led by Dr. Qiusheng Wu (ESGRS & MBRSC).' },
   { date: 'Oct 2025', text: '2nd position in the World Habitat Day Competition, Institute of Geography, University of the Punjab.' },
-  { date: '[PLACEHOLDER: Month Year]', text: '[PLACEHOLDER: add new items at the top of the `news` list in src/data.js, e.g. talks, acceptances, awards]', placeholder: true },
 ]
 
 // Publications and manuscripts. `type`: article | review | chapter.
@@ -186,22 +184,10 @@ export const projects = [
   },
 ]
 
-// Teaching, tutoring and mentoring. Delete the placeholder items you do
-// not need; the section hides itself if the list is empty.
-export const teaching = [
-  {
-    when: '[PLACEHOLDER: Semester Year]',
-    what: '[PLACEHOLDER: e.g. Teaching assistant / lab demonstrator, GIS Fundamentals, Institute of Geography]',
-    detail: '[PLACEHOLDER: one line on what you did, e.g. led weekly QGIS lab sessions for 40 students]',
-    placeholder: true,
-  },
-  {
-    when: '[PLACEHOLDER: Year]',
-    what: '[PLACEHOLDER: e.g. Peer tutoring in Python / Google Earth Engine for juniors at GSAL]',
-    detail: '',
-    placeholder: true,
-  },
-]
+// Teaching, tutoring and mentoring. Add items like
+// { when: 'Spring 2027', what: 'Teaching assistant, GIS Fundamentals', detail: '...' }
+// and the section (plus its nav link) appears automatically.
+export const teaching = []
 
 export const timeline = [
   {

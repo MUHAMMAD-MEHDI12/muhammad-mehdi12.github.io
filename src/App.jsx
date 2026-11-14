@@ -127,7 +127,7 @@ const NAV = [
   ['news', 'News'],
   ['publications', 'Publications'],
   ['projects', 'Projects'],
-  ['teaching', 'Teaching'],
+  ...(teaching.length ? [['teaching', 'Teaching']] : []),
   ['cv', 'CV'],
   ['contact', 'Contact'],
 ]
@@ -168,7 +168,6 @@ function Header({ theme, onTheme }) {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
-        <a className="brand" href="#top">{profile.name}</a>
         <button className="icon-btn nav-toggle" type="button" aria-expanded={open} aria-controls="site-nav"
           onClick={() => setOpen((o) => !o)}>
           <Icon name={open ? 'close' : 'menu'} size={20} />
